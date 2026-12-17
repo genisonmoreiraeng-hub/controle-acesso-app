@@ -8,7 +8,7 @@ O projeto foi estruturado seguindo princípios de **Clean Code**, **SOLID**, val
 
 ## ✨ Funcionalidades
 
-* **Autenticação Local:** Tela de acesso com criação automática de usuário padrão inicial (`admin` / `1234`) caso o armazenamento esteja vazio.
+* **Autenticação Local:** Tela de acesso com dados locais de demonstração configurados no primeiro uso.
 * **Gerenciamento de Usuários (CRUD):** Listagem, cadastro, edição e exclusão de usuários persistidos localmente via `AsyncStorage`, com validação de formulário e confirmação de senha.
 * **Mapa e Marcações (Geolocalização):** Integração com `react-native-maps` e `expo-location` exibindo 3 pontos marcados com identificação visual:
   1. **1 - Faculdade Impacta** (Pin Azul — Barra Funda)
@@ -22,7 +22,7 @@ O projeto foi estruturado seguindo princípios de **Clean Code**, **SOLID**, val
 
 Os testes funcionais e de interface foram executados diretamente em **dispositivo físico (Android) via Expo Go**, garantindo maior agilidade e desempenho em comparação ao emulador no computador, que apresentava lentidão elevada durante a compilação e renderização.
 
-> **Nota para o repositório:** Salve o print de execução dentro da pasta `docs/` com o nome `evidencia-mapa.jpeg` para que a imagem abaixo seja renderizada automaticamente no GitHub.
+
 
 <p align="center">
   <img src="./docs/evidencia-mapa.jpeg" alt="Evidência da tela de Mapa e Marcações no celular" width="320" />
@@ -78,9 +78,9 @@ npx expo start
 1. Instale o aplicativo **Expo Go** no seu smartphone (Android ou iOS).
 2. Conecte o celular na mesma rede Wi-Fi do computador.
 3. Escaneie o QR Code exibido no terminal.
-4. Utilize as credenciais padrão para o primeiro acesso:
-   * **Login:** `admin`
-   * **Senha:** `1234`
+## Acesso de demonstração
+   
+   O app roda com dados locais de demonstração. As credenciais de teste são configuradas no primeiro uso e não ficam versionadas neste repositório.
 
 ---
 
